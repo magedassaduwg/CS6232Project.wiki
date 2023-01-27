@@ -1,6 +1,6 @@
-# * Welcome to the CS6232-Clinic Management wiki!
+#  Welcome to the CS6232-Clinic Management wiki!
 
-## * Purposes of the project:
+##  Purposes of the project:
  The purpose of this software is to help clinics to manage their patients information, visits, and medical records. A nurse once logged in will be able schedule visits, register patients, request labs, enter lab results, and enter diagnoses.
 ## Group number G2
 ## Team Members

@@ -4,8 +4,8 @@
  The purpose of this software is to help clinics to manage their patients information, visits, and medical records. A nurse once logged in will be able schedule visits, register patients, request labs, enter lab results, and enter diagnoses.
 ## Group number G2
 ## Team Members
-Maged Assad ([ma00217@my.westga.edu](mailto:ma00217@my.westga.edu)
-John Owens ([jowens14@my.westga.edu](mailto:jowens14@my.westga.edu))
-Leemarosi Tamilarasan ([lt00044@my.westga.edu](mailto:lt00044@my.westga.edu))
+* Maged Assad ([ma00217@my.westga.edu](mailto:ma00217@my.westga.edu)
+* John Owens ([jowens14@my.westga.edu](mailto:jowens14@my.westga.edu))
+* Leemarosi Tamilarasan ([lt00044@my.westga.edu](mailto:lt00044@my.westga.edu))
 ## Scrum master:
 ## Product owner:

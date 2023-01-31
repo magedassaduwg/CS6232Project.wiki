@@ -9,3 +9,4 @@
 * Leemarosi Tamilarasan ([lt00044@my.westga.edu](mailto:lt00044@my.westga.edu))
 ## Scrum master: Maged Assad
 ## Product owner: John Owens
+## Iteration 0

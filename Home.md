@@ -11,6 +11,6 @@
 ## Product owner: John Owens
 ## Iteration 0
 
-EERD: https://github.com/magedassaduwg/CS6232Project/blob/main/GroupProjectERD.drawio.pdf\
-Mockups: https://github.com/magedassaduwg/CS6232Project/blob/main/Clinic.pdf\
-Backlog: https://github.com/magedassaduwg/CS6232Project/blob/main/CS6232%20Backlog.pdf\
+* EERD: https://github.com/magedassaduwg/CS6232Project/blob/main/GroupProjectERD.drawio.pdf\
+* Mockups: https://github.com/magedassaduwg/CS6232Project/blob/main/Clinic.pdf\
+* Backlog: https://github.com/magedassaduwg/CS6232Project/blob/main/CS6232%20Backlog.pdf\

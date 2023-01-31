@@ -10,4 +10,5 @@
 ## Scrum master: Maged Assad
 ## Product owner: John Owens
 ## Iteration 0
+https://github.com/magedassaduwg/CS6232Project.git
 https://github.com/magedassaduwg/CS6232Project/blob/main/CS6232%20Backlog.pdf

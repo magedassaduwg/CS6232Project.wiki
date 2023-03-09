@@ -7,6 +7,7 @@
 * Maged Assad ([ma00217@my.westga.edu](mailto:ma00217@my.westga.edu)
 * John Owens ([jowens14@my.westga.edu](mailto:jowens14@my.westga.edu))
 * Leemarosi Tamilarasan ([lt00044@my.westga.edu](mailto:lt00044@my.westga.edu))
+* Chadwick Flanigan ([cflanig1@my.westga.edu](mailto:cflanig1@my.westga.edu))
 ## Scrum master: Maged Assad
 ## Product owner: John Owens
 ## Iteration 0
